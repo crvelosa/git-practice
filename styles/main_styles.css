@@ -1,6 +1,6 @@
 body{
     background-color: bisque;
-    color: darkred;
+    color: navy;
 }
 
 footer {
@@ -10,5 +10,9 @@ footer {
 }
 
 li{
-color: green;
+color: cornflowerblue;  
+}
+
+h2 {
+    color: blue;
 }
